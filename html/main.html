@@ -4,10 +4,99 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PXZ AI</title>
-        <link rel="stylesheet" href="../css/main.css">
-</head>
+    <link rel="stylesheet" href="../css/main.css">
+    <style>
+        /* Styles pour l'animation de chargement */
+        .loader-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
 
+        .spinner {
+            width: 70px;
+            height: 70px;
+            border: 6px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            border-top-color: #00d4ff;
+            animation: spin 1.2s linear infinite;
+            margin-bottom: 25px;
+        }
+
+        .loading-text {
+            color: white;
+            font-size: 22px;
+            font-weight: 500;
+            margin-bottom: 15px;
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .percentage {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 18px;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .progress-bar {
+            width: 300px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #00d4ff, #0088ff);
+            border-radius: 2px;
+            transition: width 0.3s ease;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .loader-hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        /* Masquer le contenu principal pendant le chargement */
+        body > *:not(.loader-container) {
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        body.loaded > *:not(.loader-container) {
+            opacity: 1;
+        }
+    </style>
+</head>
 <body>
+    <!-- Écran de chargement -->
+    <div class="loader-container" id="loader">
+        <div class="spinner"></div>
+        <div class="loading-text" id="loadingText">Initializing PXZ AI System...</div>
+        <div class="percentage" id="percentage">0%</div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <!-- Ton contenu original (inchangé) -->
     <div id="menu">
         <h3 id="tools">Tools</h3>
         <h3 id="Pricing">Pricing</h3>
@@ -59,5 +148,107 @@
     <div>
         <p>end</p>
     </div>
+
+    <script>
+        // État du portfolio
+        const portfolio = {
+            loading: true,
+            status: 'initializing ...'
+        };
+
+      //   étapes de loader by sohel
+        const loader = document.getElementById('loader');
+        const loadingText = document.getElementById('loadingText');
+        const percentage = document.getElementById('percentage');
+        const progressFill = document.getElementById('progressFill');
+
+        // étapes du chargement avec des messages adaptés à PXZ AI en gros simulations pour un avenir trés loin
+        const loadingSteps = [
+            { percent: 15, text: "Loading AI Core Modules..." },
+            { percent: 30, text: "Initializing Neural Networks..." },
+            { percent: 45, text: "Training AI Humanizer Model..." },
+            { percent: 60, text: "Configuring Bypass Algorithms..." },
+            { percent: 75, text: "Loading Chat Interface..." },
+            { percent: 90, text: "Preparing Essay Composer..." },
+            { percent: 100, text: "AI System Ready!" }
+        ];
+
+        let currentStep = 0;
+        const totalSteps = loadingSteps.length;
+        const stepDuration = 400; // ms entre chaque étape
+
+        // Fonction pour simuler le chargement troyver en open source
+        function simulateLoading() {
+            if (currentStep < totalSteps) {
+                const step = loadingSteps[currentStep];
+                
+                // Mettre à jour l'interface
+                percentage.textContent = `${step.percent}%`;
+                progressFill.style.width = `${step.percent}%`;
+                loadingText.textContent = step.text;
+                portfolio.status = step.text;
+                
+                currentStep++;
+                
+                // Passer à l'étape suivante
+                setTimeout(simulateLoading, stepDuration);
+            } else {
+                // Chargement terminé
+                finishLoading();
+            }
+        }
+
+        // Fonction pour terminer le chargement troyver en open source a etudié
+        function finishLoading() {
+            portfolio.loading = false;
+            portfolio.status = 'ready';
+            
+            // Cacher 
+            loader.classList.add('loader-hidden');
+            
+            // Afficher
+            document.body.classList.add('loaded');
+            
+          //   le set time
+            setTimeout(() => {
+                if (loader.parentNode) {
+                    loader.parentNode.removeChild(loader);
+                }
+            }, 500);
+            
+            // Log de confirmation
+            console.log('PXZ AI System loaded successfully gg vous avez check la console web!', portfolio);
+        }
+
+        // Démarrer la vrai page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Démarrer l'animation après un petit délai bug trouver a corriger apres 
+            setTimeout(() => {
+                simulateLoading();
+            }, 300);
+            
+            // Sécu si ca bug ou autre sa force la fin de l anim
+            setTimeout(() => {
+                if (portfolio.loading) {
+                    console.log('Forcing load completion...');
+                    finishLoading();
+                }
+            }, 8000); // Timeout après 8 ms 
+        });
+
+        // Optionnel : charger aussi les ressources externes
+        window.addEventListener('load', () => {
+           
+          //  check de fin
+            if (!portfolio.loading) return;
+            
+            // Sinon ca fini
+            setTimeout(() => {
+                if (portfolio.loading) {
+                    finishLoading();
+                }
+            }, 500);
+        });
+    </script>
 </body>
 </html>
