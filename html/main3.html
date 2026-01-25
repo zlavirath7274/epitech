@@ -311,5 +311,108 @@
         </div>
       </div>
     </footer>
+     <!--  script de fake loading a mettre dans tout les html a la fin -->
+    <script>
+      // petit test d animations melanger avec mdn et du code open source de codeopen.io
+        // État du portfolio pour epitech
+        const portfolio = {
+            loading: true,
+            status: 'initializing ...'
+        };
+
+      //   étapes de loader by sohel
+        const loader = document.getElementById('loader');
+        const loadingText = document.getElementById('loadingText');
+        const percentage = document.getElementById('percentage');
+        const progressFill = document.getElementById('progressFill');
+
+        // étapes du chargement avec des messages adaptés à PXZ AI en gros simulations pour un avenir trés loin
+        const loadingSteps = [
+            { percent: 15, text: "Loading AI Core Modules..." },
+            { percent: 30, text: "Initializing Neural Networks..." },
+            { percent: 45, text: "Training AI Humanizer Model..." },
+            { percent: 60, text: "Configuring Bypass Algorithms..." },
+            { percent: 75, text: "Loading Chat Interface..." },
+            { percent: 90, text: "Preparing Essay Composer..." },
+            { percent: 100, text: "AI System Ready!" }
+        ];
+
+        let currentStep = 0;
+        const totalSteps = loadingSteps.length;
+        const stepDuration = 400; // ms entre chaque étape
+
+        // Fonction pour simuler le chargement trouver en open source
+        function simulateLoading() {
+            if (currentStep < totalSteps) {
+                const step = loadingSteps[currentStep];
+                
+                // Mettre à jour l'interface
+                percentage.textContent = `${step.percent}%`;
+                progressFill.style.width = `${step.percent}%`;
+                loadingText.textContent = step.text;
+                portfolio.status = step.text;
+                
+                currentStep++;
+                
+                // Passer à l'étape suivante
+                setTimeout(simulateLoading, stepDuration);
+            } else {
+                // Chargement terminé
+                finishLoading();
+            }
+        }
+
+        // Fonction pour terminer le chargement troyver en open source a etudié
+        function finishLoading() {
+            portfolio.loading = false;
+            portfolio.status = 'ready';
+            
+            // Cacher 
+            loader.classList.add('loader-hidden');
+            
+            // Afficher
+            document.body.classList.add('loaded');
+            
+          //   le set time
+            setTimeout(() => {
+                if (loader.parentNode) {
+                    loader.parentNode.removeChild(loader);
+                }
+            }, 500);
+            
+            // Log de confirmation
+            console.log('PXZ AI System loaded successfully gg vous avez check la console web!', portfolio);
+        }
+
+        // Démarrer la vrai page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Démarrer l'animation après un petit délai bug trouver a corriger apres 
+            setTimeout(() => {
+                simulateLoading();
+            }, 300);
+            
+            // Sécu si ca bug ou autre sa force la fin de l anim
+            setTimeout(() => {
+                if (portfolio.loading) {
+                    console.log('Forcing load completion...');
+                    finishLoading();
+                }
+            }, 8000); // Timeout après 8 ms 
+        });
+
+        // Optionnel : charger aussi les ressources externes
+        window.addEventListener('load', () => {
+           
+          //  check de fin
+            if (!portfolio.loading) return;
+            
+            // Sinon ca fini
+            setTimeout(() => {
+                if (portfolio.loading) {
+                    finishLoading();
+                }
+            }, 500);
+        });
+    </script>
   </div>
 </html>
