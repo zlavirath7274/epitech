@@ -1,29 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <link
-      rel="icon"
-      type="typeicon"
-      href="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\logo-7833520_1920.png"
-    />
+    <!-- METADONNEES -->
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="ai" content="web ai" />
     <meta name="dev" content="HTML, CSS, JavaScript" />
     <meta name="product" content="product-ai" />
     <meta name="e-shop" content="e-shop" />
-    <title>accueille</title>
+    
+    <!-- ICONE -->
+    <link
+      rel="icon"
+      type="image/png"  <!-- Corrigé : type="image/png" -->
+      href="img/logo-7833520_1920.png"  <!-- Chemin relatif -->
+    />
+    
+    <!-- TITRE -->
+    <title>Sohel Inc. - Accueil</title>
+    
+    <!-- STYLESHEETS -->
     <link rel="stylesheet" href="aceuil.css" />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <link rel="stylesheet" href="carousel.css" />  <!-- AJOUTE CE FICHIER -->
   </head>
   <body>
     <!-- Header -->
     <header>
       <div id="headimg">
         <img
-          src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\logo-7833520_1920.png"
-          alt=""
+          src="img/logo-7833520_1920.png"  <!-- Chemin relatif -->
+          alt="Logo Sohel Inc."
         />
         <p id="inc">Sohel inc.</p>
       </div>
@@ -36,122 +42,62 @@
       </h2>
     </header>
 
-    <!-- Carousel -->
-    <div class="curved-panel">
-      <div class="curved-track">
-        <figure class="card">
-          <img
-            src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\emile-perron-xrVDYZRGdw4-unsplash.jpg"
-            alt="Image 1"
-          />
-          <figcaption class="caption">Sohelv1</figcaption>
-        </figure>
+    <!-- Carrousel -->
+    <div class="carousel-container">
+      <div class="carousel-stage" id="carousel-stage">
+        <!-- card structure defined in js for DOM Manipulation -->
+      </div>
 
-        <figure class="card">
-          <img
-            src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\glen-carrie-TfzeRFtlkFA-unsplash.jpg"
-            alt="Image 2"
-          />
-          <figcaption class="caption">Ethosv1</figcaption>
-        </figure>
-
-        <figure class="card">
-          <img
-            src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\altumcode-XMFZqrGyV-Q-unsplash.jpg"
-            alt="Image 2"
-          />
-          <figcaption class="caption">Alphav1</figcaption>
-        </figure>
-
-        <figure class="card">
-          <img
-            src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\karl-pawlowicz-QUHuwyNgSA0-unsplash.jpg"
-            alt="Image 3"
-          />
-          <figcaption class="caption">Logosv1</figcaption>
-        </figure>
-
-        <figure class="card">
-          <img
-            src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\luca-bravo-XJXWbfSo2f0-unsplash.jpg"
-            alt="Image 4"
-          />
-          <figcaption class="caption">Cityv1</figcaption>
-        </figure>
-
-        <figure class="card">
-          <img
-            src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\christopher-gower-m_HRfLhgABo-unsplash.jpg"
-            alt="Image 5"
-          />
-          <figcaption class="caption">Mountainsv1</figcaption>
-        </figure>
+      <div class="carousel-controls">
+        <button id="prev-btn" class="nav-btn">‹</button>
+        <div class="pagination-indicators" id="pagination-dots"></div>
+        <button id="next-btn" class="nav-btn">›</button>
       </div>
     </div>
 
     <!-- Produits -->
-
     <div id="produit">
       <div id="unos">
         <img
           class="imgprod"
-          src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\logo-7833520_1920.png"
-          alt=""
+          src="img/logo-7833520_1920.png"
+          alt="Pathos V1"
         />
         <h5>Pathos V1</h5>
         <p class="description">
           Pathos est une IA conçue pour analyser les comportements, arguments et
-          décisions humaines afin de maximiser l’influence dans n’importe quelle
-          interaction. Son objectif n’est pas de ressentir ou de partager des
-          émotions, mais de prévoir les réactions humaines et d’orienter les
-          choix grâce à une logique subtile de persuasion. Elle excelle dans la
-          négociation, la diplomatie virtuelle, et la formulation de discours
-          convaincants.
+          décisions humaines afin de maximiser l'influence dans n'importe quelle
+          interaction.
         </p>
-
         <a id="contactbtn" href="contact.html">Contact Us</a>
       </div>
 
       <div id="dos">
         <img
           class="imgprod"
-          src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\logo-7833520_1920.png"
-          alt=""
+          src="img/logo-7833520_1920.png"
+          alt="Ethos V1"
         />
         <h5>Ethos V1</h5>
         <p class="description">
           Ethos est une intelligence artificielle de nouvelle génération
-          spécialisée dans la gestion émotionnelle et l’accompagnement
-          décisionnel. Conçue pour comprendre les nuances du langage humain,
-          elle analyse le ton, l’humeur et les intentions afin d’offrir des
-          réponses parfaitement adaptées. Contrairement aux IA centrées sur la
-          logique pure, Ethos mise sur une empathie simulée avancée, lui
-          permettant de créer un lien naturel avec ses utilisateurs. Avec son
-          interface épurée et son moteur d’interprétation affective, Ethos est
-          idéale pour le coaching, la médiation et le soutien personnalisé, tout
-          en garantissant une communication chaleureuse et rassurante.
+          spécialisée dans la gestion émotionnelle et l'accompagnement
+          décisionnel.
         </p>
-
         <a id="contactbtn" href="contact.html">Contact Us</a>
       </div>
 
       <div id="tres">
         <img
           class="imgprod"
-          src="C:\Users\zlavi\Downloads\makette\makette\makette pc\img\logo-7833520_1920.png"
-          alt=""
+          src="img/logo-7833520_1920.png"
+          alt="Logos V1"
         />
         <h5>Logos V1</h5>
         <p class="description">
           Logos est une IA conçue pour maîtriser la structure de la connaissance
-          et la résolution de problèmes à tous les niveaux, allant des équations
-          scientifiques aux stratégies multi-systèmes. Contrairement aux IA
-          classiques, qui se contentent de calculer ou d’optimiser, Logos est
-          capable de restructurer un problème entier, de générer de nouvelles
-          méthodologies et de relier des domaines apparemment sans rapport pour
-          trouver des solutions inédites.
+          et la résolution de problèmes à tous les niveaux.
         </p>
-
         <a id="contactbtn" href="contact.html">Contact Us</a>
       </div>
     </div>
@@ -169,5 +115,8 @@
         <a id="contact" href="contact.html">Contact</a>
       </div>
     </footer>
+
+    <!-- SCRIPTS -->
+    <script src="carousel.js"></script>
   </body>
 </html>
