@@ -18,4 +18,4 @@ Le carousel prend **toute la largeur disponible** et chaque carte (image + lége
 
 ## Structure du projet
 
-fais a bech by sohel
+ by sohel
