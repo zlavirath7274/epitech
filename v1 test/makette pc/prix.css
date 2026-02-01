@@ -1,0 +1,329 @@
+* {
+  background-color: #0a2240;
+  @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@600;700;800&family=Poppins:wght@500;600&display=swap");
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.5px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+img {
+  width: 100px;
+  margin: 10px;
+}
+
+h5 {
+  height: 30px;
+}
+
+a {
+  text-decoration: none;
+  color: #79d66b;
+  transition: transform 0.2s ease;
+  display: inline-block;
+  text-decoration: none;
+  margin: 10px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+a:hover {
+  transform: scale(1.5);
+  /* pour aggrandir */
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  margin-left: 0%;
+  background-color: #031122;
+  margin-right: 0%;
+}
+
+#headimg {
+  display: flex;
+  justify-content: flex-start;
+  background-color: #031122;
+  align-items: center;
+  padding: 20px;
+  width: 33%;
+}
+
+header img {
+  width: 70px;
+  height: 70px;
+  background-color: #031122;
+  /* padding-top: 13px; */
+}
+header h1 {
+  background-color: #031122;
+  width: 33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+header h2 {
+  background-color: #031122;
+  width: 33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#affichage {
+  background-color: black;
+}
+#inc,
+#affichage,
+#menu,
+#About,
+#prix,
+#home {
+  background-color: #031122;
+}
+#produit,
+#produit2 {
+  display: flex;
+  justify-content: space-around;
+
+  margin: 40px;
+  padding: 10px;
+  margin-left: 0%;
+  margin-right: 0%;
+}
+
+#carrouselle {
+  text-align: center;
+  background-color: yellow;
+
+  padding: 10px;
+  margin: 10px;
+}
+
+#dos,
+#tres,
+#unos,
+#septiembre,
+#sixos,
+#cinquos,
+#quatros {
+  height: 300px;
+  margin: 10px;
+  padding: 10px;
+  transition: transform 0.2s ease;
+  display: inline-block;
+  text-decoration: none;
+  margin: 10px;
+  overflow: hidden;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border: 4px solid #ffffff;
+  border-radius: 50px;
+  padding: 10px;
+}
+
+#maCheckbox {
+  display: none;
+}
+
+#unos:hover,
+#dos:hover,
+#tres:hover,
+#septiembre:hover,
+#sixos:hover,
+#cinquos:hover,
+#quatros:hover {
+  transform: scale(1.1);
+  overflow-y: scroll;
+}
+
+#carouselle {
+  height: 500px;
+  background-color: #007bff;
+}
+
+.imgprod {
+  text-align: center;
+}
+
+.description {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+#back {
+  display: flex;
+  text-align: start;
+
+  justify-content: center;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  background-color: #031122;
+  padding: 0px;
+  margin: 0px;
+}
+
+footer div {
+  background-color: #031122;
+  width: 33%;
+}
+
+#gauche,
+#mid,
+#droite {
+  display: flex;
+  background-color: #031122;
+  justify-content: center;
+  text-align: center;
+}
+
+#soso,
+#bysoso,
+#mention,
+#contact {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  background-color: #031122;
+  text-align: center;
+}
+p {
+  color: #ffffff;
+}
+
+#prix {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+#vedette {
+  text-align: center;
+  margin: 10px;
+  border: yellow solid 4px;
+}
+
+@media (max-width: 768px) {
+  /* ----- Header ----- */
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  #headimg {
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  header h1 {
+    width: 100%;
+    justify-content: center;
+  }
+
+  header h2 {
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  a:hover {
+    transform: scale(1.1);
+  }
+
+  #carouselle {
+    height: 200px;
+  }
+
+  #produit,
+  #produit2 {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 25px;
+    padding: 10px;
+  }
+
+  #unos,
+  #dos,
+  #tres,
+  #septiembre,
+  #sixos,
+  #cinquos,
+  #quatros {
+    width: 90%;
+    height: auto;
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  .imgprod {
+    width: 80%;
+    height: auto;
+  }
+
+  .description {
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  footer div {
+    width: 100%;
+  }
+
+  #droite {
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  #mention,
+  #contact {
+    margin-top: 10px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  input[type="email"],
+  textarea {
+    font-size: 16px;
+  }
+}
+
+.button-contact {
+  font-size: 30px;
+}
+
+p {
+  margin: 10px;
+  padding: 10px;
+}
+
+h5 {
+  font-size: 40px;
+}
