@@ -12,6 +12,8 @@
 
 body {
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background-color: #0a2240;
 }
 
@@ -155,6 +157,7 @@ footer {
   padding: 20px;
   margin: 0px;
   background-color: #031122;
+  margin-top: auto;
 }
 
 footer div {
