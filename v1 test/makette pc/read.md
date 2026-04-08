@@ -14,8 +14,8 @@ Le carousel prend **toute la largeur disponible** et chaque carte (image + lége
 - Footer simple avec mentions légales et contact.
 - Effets CSS : hover, zoom, bordures arrondies.
 - Responsive pour tous types d’écrans.
-  -effet entre chaque ecran
+  - effet entre chaque écran
 
 ## Structure du projet
 
- by sohel
+ By Sohel

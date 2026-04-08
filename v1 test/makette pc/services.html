@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- METADONNEES -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="ai" content="web ai" />
+  <meta name="dev" content="HTML, CSS, JavaScript" />
+  <meta name="product" content="product-ai" />
+  <meta name="e-shop" content="e-shop" />
+  
+  <!-- ICONE -->
+  <link rel="icon" type="image/png" href="img/logo-7833520_1920.png" />
+  
+  <!-- TITRE -->
+  <title>Sohel Inc. - Service</title>
+  
+  <!-- STYLESHEETS -->
+  <link rel="stylesheet" href="services.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div id="headimg">
+      <img
+        src="img/logo-7833520_1920.png"
+        alt="Logo Sohel Inc."
+      />
+      <p id="inc">Sohel Inc.</p>
+    </div>
+    <h1 id="affichage">Dashbord</h1>
+
+    <h2 id="menu">
+      <a id="About" href="contact.html">About</a>
+      <a id="prix" href="prix.html">Prix</a>
+      <a id="services" class="active" href="services.html">Service</a>
+      <a id="home" href="accueil.html">Home</a>
+    </h2>
+  </header>
+
+  <!-- Dashboard Content -->
+  <div class="page-shell">
+    <main>
+      <!-- Lead block -->
+      <section class="page-lead-block">
+        <p class="page-lead">Dashbord test en HTML CSS pour Epitech.</p>
+      </section>
+
+      <!-- Project Selection -->
+      <section class="project-selector">
+        <p>Sélectionnez un projet :</p>
+        <div class="tab-list">
+          <button class="tab active" data-project="pathos">Pathos V1</button>
+          <button class="tab" data-project="ethos">Ethos V1</button>
+          <button class="tab" data-project="logos">Logos V1</button>
+        </div>
+      </section>
+
+      <!-- Dashboard Panels -->
+      <section class="dashboard-panel">
+        <!-- Pathos Panel -->
+        <article class="project-panel active" id="pathos">
+          <h2>Pathos V1</h2>
+          <p class="project-description">IA spécialisée dans l’analyse émotionnelle et la persuasion.</p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Taux de conversion</span>
+              <strong>72%</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Messages traités</span>
+              <strong>14 800</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Satisfaction</span>
+              <strong>4.3 / 5</strong>
+            </div>
+          </div>
+          <div class="progress-block">
+            <span>Performance projet</span>
+            <div class="progress-bar"><div style="width: 75%"></div></div>
+          </div>
+        </article>
+
+        <!-- Ethos Panel -->
+        <article class="project-panel" id="ethos">
+          <h2>Ethos V1</h2>
+          <p class="project-description">IA dédiée à l’accompagnement émotionnel et à la médiation.</p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Taux de réponse</span>
+              <strong>85%</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Sessions actives</span>
+              <strong>9 200</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Adoption</span>
+              <strong>68%</strong>
+            </div>
+          </div>
+          <div class="progress-block">
+            <span>Stabilité</span>
+            <div class="progress-bar"><div style="width: 82%"></div></div>
+          </div>
+        </article>
+
+        <!-- Logos Panel -->
+        <article class="project-panel" id="logos">
+          <h2>Logos V1</h2>
+          <p class="project-description">IA de raisonnement et de résolution de problèmes complexes.</p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Résolutions réussies</span>
+              <strong>91%</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Propositions générées</span>
+              <strong>6 400</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Temps moyen</span>
+              <strong>2.4 min</strong>
+            </div>
+          </div>
+          <div class="progress-block">
+            <span>Efficacité</span>
+            <div class="progress-bar"><div style="width: 88%"></div></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="explain-box">
+        <h2>Comment ça marche ?</h2>
+        <p>Cette page reprend le style et les projets IA de Sohel Inc. : elle montre trois dashboards liés aux mêmes modèles que ceux du reste du site.</p>
+        <ul>
+          <li>HTML : structure des boutons et des blocs de données.</li>
+          <li>CSS : mise en forme dans le même esprit visuel que les autres pages.</li>
+          <li>JS : bascule entre les projets sans recharger la page.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div id="gauche">
+      <p id="bysoso">By Sohel</p>
+    </div>
+    <div class="mid">
+      <h3 id="soso">Sohel</h3>
+    </div>
+    <div id="droite">
+      <a id="mention" href="#">Mentions légales</a>
+      <a id="contact" href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="services.js"></script>
+</body>
+</html>
