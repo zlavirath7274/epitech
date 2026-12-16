@@ -1,2 +1,2 @@
-# epitech
-just a webn site for my school
+# Epitech
+My first website, built for my Web@cadémie application at Epitech Lille.
